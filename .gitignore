@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+
+# Local model files (recommended to keep repository size small)
+*.keras
+*.h5
+image_data.npy
+metadata.csv
